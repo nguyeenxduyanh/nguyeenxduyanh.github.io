@@ -498,3 +498,6 @@ body::before {
   text-wrap: balance;
 }
 @media (max-height: 40rem) { .toc-drawer__motto { display: none; } }
+
+/* Nút bắt đầu đọc: chừa chỗ cho đường kẻ và hoa sao ở mép trên của .section */
+.section.sub-cta { padding-block-start: 2.75rem; }
